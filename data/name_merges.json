@@ -31,7 +31,7 @@
   },
   {
     "canonical": "A. O. Scott",
-    "canonical_count": 3525,
+    "canonical_count": 3526,
     "merged": [
       {
         "name": "A. O. SCOTT",
@@ -175,7 +175,7 @@
   },
   {
     "canonical": "Adam B. Ellick",
-    "canonical_count": 231,
+    "canonical_count": 232,
     "merged": [
       {
         "name": "ADAM B. ELLICK",
@@ -329,7 +329,7 @@
   },
   {
     "canonical": "Alan Cowell",
-    "canonical_count": 3325,
+    "canonical_count": 3327,
     "merged": [
       {
         "name": "Alan S. Cowell",
@@ -463,7 +463,7 @@
   },
   {
     "canonical": "Alex Williams",
-    "canonical_count": 917,
+    "canonical_count": 923,
     "merged": [
       {
         "name": "Alex T. Williams",
@@ -513,7 +513,7 @@
   },
   {
     "canonical": "Alexandra E. Petri",
-    "canonical_count": 404,
+    "canonical_count": 405,
     "merged": [
       {
         "name": "Alexandra Petri",
@@ -995,7 +995,7 @@
   },
   {
     "canonical": "Andrew E. Kramer",
-    "canonical_count": 2498,
+    "canonical_count": 2502,
     "merged": [
       {
         "name": "ANDREW M. KRAMER",
@@ -1063,7 +1063,7 @@
   },
   {
     "canonical": "Andrew Ross Sorkin",
-    "canonical_count": 4181,
+    "canonical_count": 4201,
     "merged": [
       {
         "name": "Andrew Sorkin",
@@ -1217,11 +1217,11 @@
   },
   {
     "canonical": "Ann Hinga Klein",
-    "canonical_count": 38,
+    "canonical_count": 39,
     "merged": [
       {
         "name": "Ann Klein",
-        "count": 3
+        "count": 4
       }
     ]
   },
@@ -1585,7 +1585,7 @@
   },
   {
     "canonical": "Ashley Wu",
-    "canonical_count": 110,
+    "canonical_count": 113,
     "merged": [
       {
         "name": "Ashley Shannon Wu",
@@ -2141,7 +2141,7 @@
   },
   {
     "canonical": "Brian X. Chen",
-    "canonical_count": 1254,
+    "canonical_count": 1255,
     "merged": [
       {
         "name": "Brian Chen",
@@ -2263,7 +2263,7 @@
     "merged": [
       {
         "name": "Brian O. Otieno",
-        "count": 14
+        "count": 15
       }
     ]
   },
@@ -2479,7 +2479,7 @@
   },
   {
     "canonical": "Carl Hulse",
-    "canonical_count": 3936,
+    "canonical_count": 3951,
     "merged": [
       {
         "name": "Carl E. Hulse",
@@ -2717,7 +2717,7 @@
   },
   {
     "canonical": "Chang W. Lee",
-    "canonical_count": 142,
+    "canonical_count": 143,
     "merged": [
       {
         "name": "Chang Lee",
@@ -3033,7 +3033,7 @@
   },
   {
     "canonical": "Christopher Lee",
-    "canonical_count": 23,
+    "canonical_count": 24,
     "merged": [
       {
         "name": "CHRISTOPHER LEE",
@@ -3043,7 +3043,7 @@
   },
   {
     "canonical": "Christopher Miller",
-    "canonical_count": 4,
+    "canonical_count": 5,
     "merged": [
       {
         "name": "Christopher R. Miller",
@@ -3063,7 +3063,7 @@
   },
   {
     "canonical": "Christopher F. Schuetze",
-    "canonical_count": 685,
+    "canonical_count": 687,
     "merged": [
       {
         "name": "Christopher Schuetze",
@@ -3123,7 +3123,7 @@
   },
   {
     "canonical": "Claire Cain Miller",
-    "canonical_count": 1708,
+    "canonical_count": 1711,
     "merged": [
       {
         "name": "Claire Miller",
@@ -3393,7 +3393,7 @@
   },
   {
     "canonical": "D. W. Gibson",
-    "canonical_count": 67,
+    "canonical_count": 68,
     "merged": [
       {
         "name": "D. W. GIBSON",
@@ -3457,7 +3457,7 @@
   },
   {
     "canonical": "Damien Cave",
-    "canonical_count": 1678,
+    "canonical_count": 1683,
     "merged": [
       {
         "name": "DAMIEN CAVE",
@@ -3507,7 +3507,7 @@
   },
   {
     "canonical": "Dana G. Smith",
-    "canonical_count": 157,
+    "canonical_count": 159,
     "merged": [
       {
         "name": "Dana G <missing Dot> Smith",
@@ -3817,7 +3817,7 @@
   },
   {
     "canonical": "David C. Adams",
-    "canonical_count": 95,
+    "canonical_count": 98,
     "merged": [
       {
         "name": "David G. Adams",
@@ -3965,7 +3965,7 @@
   },
   {
     "canonical": "David W. Chen",
-    "canonical_count": 1959,
+    "canonical_count": 1962,
     "merged": [
       {
         "name": "David Chen",
@@ -4093,7 +4093,7 @@
   },
   {
     "canonical": "David A. Fahrenthold",
-    "canonical_count": 163,
+    "canonical_count": 164,
     "merged": [
       {
         "name": "David Fahrenthold",
@@ -4143,7 +4143,7 @@
   },
   {
     "canonical": "David Goodman",
-    "canonical_count": 20,
+    "canonical_count": 21,
     "merged": [
       {
         "name": "David C. Goodman",
@@ -4163,7 +4163,7 @@
   },
   {
     "canonical": "David M. Halbfinger",
-    "canonical_count": 1494,
+    "canonical_count": 1505,
     "merged": [
       {
         "name": "DAVID M. HALBFINGER",
@@ -4693,7 +4693,7 @@
   },
   {
     "canonical": "David E. Sanger",
-    "canonical_count": 3989,
+    "canonical_count": 4001,
     "merged": [
       {
         "name": "David E Sanger",
@@ -4733,7 +4733,7 @@
   },
   {
     "canonical": "David Maurice Smith",
-    "canonical_count": 6,
+    "canonical_count": 7,
     "merged": [
       {
         "name": "David T. Smith",
@@ -5735,7 +5735,7 @@
   },
   {
     "canonical": "Elizabeth Anne Brown",
-    "canonical_count": 17,
+    "canonical_count": 18,
     "merged": [
       {
         "name": "Elizabeth Nolan Brown",
@@ -5829,7 +5829,7 @@
   },
   {
     "canonical": "Elizabeth Passarella",
-    "canonical_count": 21,
+    "canonical_count": 22,
     "merged": [
       {
         "name": "Elizabeth Schatz Passarella",
@@ -5966,11 +5966,11 @@
     ]
   },
   {
-    "canonical": "Emily May",
-    "canonical_count": 2,
+    "canonical": "Emily J. May",
+    "canonical_count": 3,
     "merged": [
       {
-        "name": "Emily J. May",
+        "name": "Emily May",
         "count": 2
       }
     ]
@@ -6017,7 +6017,7 @@
   },
   {
     "canonical": "Emma G. Fitzsimmons",
-    "canonical_count": 1339,
+    "canonical_count": 1346,
     "merged": [
       {
         "name": "Emma Graves Fitzsimmons",
@@ -6159,7 +6159,7 @@
   },
   {
     "canonical": "Eric Lipton",
-    "canonical_count": 1810,
+    "canonical_count": 1812,
     "merged": [
       {
         "name": "Eric S. Lipton",
@@ -6249,7 +6249,7 @@
   },
   {
     "canonical": "Eric A. Taub",
-    "canonical_count": 949,
+    "canonical_count": 950,
     "merged": [
       {
         "name": "Eric A <missing Dot> Taub",
@@ -6377,7 +6377,7 @@
   },
   {
     "canonical": "Erin McCann",
-    "canonical_count": 89,
+    "canonical_count": 90,
     "merged": [
       {
         "name": "Erin McCANN",
@@ -6575,7 +6575,7 @@
   },
   {
     "canonical": "Florence Fabricant",
-    "canonical_count": 8108,
+    "canonical_count": 8111,
     "merged": [
       {
         "name": "FLORENCE FABRICANT",
@@ -7133,7 +7133,7 @@
   },
   {
     "canonical": "Glenn Thrush",
-    "canonical_count": 1261,
+    "canonical_count": 1265,
     "merged": [
       {
         "name": "Glenn H. Thrush",
@@ -7381,7 +7381,7 @@
   },
   {
     "canonical": "Heather Senison",
-    "canonical_count": 225,
+    "canonical_count": 230,
     "merged": [
       {
         "name": "HEATHER SENISON",
@@ -7465,7 +7465,7 @@
   },
   {
     "canonical": "Helene Cooper",
-    "canonical_count": 2387,
+    "canonical_count": 2390,
     "merged": [
       {
         "name": "Helene C. Cooper",
@@ -7559,7 +7559,7 @@
   },
   {
     "canonical": "Hetty Lui McKinnon",
-    "canonical_count": 4,
+    "canonical_count": 5,
     "merged": [
       {
         "name": "Hetty McKinnon",
@@ -7569,7 +7569,7 @@
   },
   {
     "canonical": "Hilarie M. Sheets",
-    "canonical_count": 319,
+    "canonical_count": 321,
     "merged": [
       {
         "name": "HILARIE M. SHEETS",
@@ -7603,7 +7603,7 @@
     "merged": [
       {
         "name": "Hillary Clinton",
-        "count": 6
+        "count": 7
       }
     ]
   },
@@ -7717,7 +7717,7 @@
   },
   {
     "canonical": "Ian Stewart",
-    "canonical_count": 619,
+    "canonical_count": 634,
     "merged": [
       {
         "name": "Ian A. Stewart",
@@ -7875,7 +7875,7 @@
   },
   {
     "canonical": "J. D. Biersdorfer",
-    "canonical_count": 3458,
+    "canonical_count": 3463,
     "merged": [
       {
         "name": "J. D. BIERSDORFER",
@@ -8375,7 +8375,7 @@
   },
   {
     "canonical": "Jamie Lincoln Kitman",
-    "canonical_count": 34,
+    "canonical_count": 35,
     "merged": [
       {
         "name": "Jamie Kitman",
@@ -8559,7 +8559,7 @@
   },
   {
     "canonical": "Jason Bailey",
-    "canonical_count": 300,
+    "canonical_count": 302,
     "merged": [
       {
         "name": "Jason M. Bailey",
@@ -8569,7 +8569,7 @@
   },
   {
     "canonical": "Jason DeParle",
-    "canonical_count": 159,
+    "canonical_count": 163,
     "merged": [
       {
         "name": "Jason Deparle",
@@ -9003,7 +9003,7 @@
   },
   {
     "canonical": "Jennifer Schuessler",
-    "canonical_count": 1440,
+    "canonical_count": 1444,
     "merged": [
       {
         "name": "JENNIFER SCHUESSLER",
@@ -9113,7 +9113,7 @@
   },
   {
     "canonical": "Jer\u00e9 Longman",
-    "canonical_count": 2142,
+    "canonical_count": 2146,
     "merged": [
       {
         "name": "JER\u00c9 LONGMAN",
@@ -9153,7 +9153,7 @@
   },
   {
     "canonical": "Jesse McKinley",
-    "canonical_count": 2592,
+    "canonical_count": 2594,
     "merged": [
       {
         "name": "Jesse McKINLEY",
@@ -9231,7 +9231,7 @@
   },
   {
     "canonical": "Jill P. Capuzzo",
-    "canonical_count": 640,
+    "canonical_count": 642,
     "merged": [
       {
         "name": "Jill C. Capuzzo",
@@ -9417,7 +9417,7 @@
   },
   {
     "canonical": "Joanne Kaufman",
-    "canonical_count": 481,
+    "canonical_count": 482,
     "merged": [
       {
         "name": "Joanne L. Kaufman",
@@ -9890,6 +9890,10 @@
       {
         "name": "John B. King Jr.",
         "count": 1
+      },
+      {
+        "name": "John C. Coffee Jr.",
+        "count": 1
       }
     ]
   },
@@ -10343,7 +10347,7 @@
     "merged": [
       {
         "name": "Jonah E. Bromwich",
-        "count": 763
+        "count": 764
       }
     ]
   },
@@ -10831,7 +10835,7 @@
   },
   {
     "canonical": "Joyce Cohen",
-    "canonical_count": 1138,
+    "canonical_count": 1140,
     "merged": [
       {
         "name": "JOYCE COHEN",
@@ -10981,7 +10985,7 @@
   },
   {
     "canonical": "Julie Bosman",
-    "canonical_count": 2508,
+    "canonical_count": 2512,
     "merged": [
       {
         "name": "JULIE BOSMAN",
@@ -11011,7 +11015,7 @@
   },
   {
     "canonical": "Julie Halpert",
-    "canonical_count": 23,
+    "canonical_count": 24,
     "merged": [
       {
         "name": "Julie Edelson Halpert",
@@ -11041,7 +11045,7 @@
   },
   {
     "canonical": "Julie Lasky",
-    "canonical_count": 618,
+    "canonical_count": 623,
     "merged": [
       {
         "name": "JULIE LASKY",
@@ -11071,7 +11075,7 @@
   },
   {
     "canonical": "Juliet Macur",
-    "canonical_count": 1589,
+    "canonical_count": 1590,
     "merged": [
       {
         "name": "Juliet MacUR",
@@ -11125,7 +11129,7 @@
     "merged": [
       {
         "name": "Justin J Wee",
-        "count": 5
+        "count": 6
       }
     ]
   },
@@ -11961,7 +11965,7 @@
   },
   {
     "canonical": "Kurt Campbell",
-    "canonical_count": 9,
+    "canonical_count": 10,
     "merged": [
       {
         "name": "Kurt M. Campbell",
@@ -12449,7 +12453,7 @@
   },
   {
     "canonical": "Lisa Abend",
-    "canonical_count": 81,
+    "canonical_count": 82,
     "merged": [
       {
         "name": "Lisa Anne Abend",
@@ -12479,7 +12483,7 @@
   },
   {
     "canonical": "Lisa Friedman",
-    "canonical_count": 1015,
+    "canonical_count": 1026,
     "merged": [
       {
         "name": "Lisa K. Friedman",
@@ -12519,7 +12523,7 @@
   },
   {
     "canonical": "Lisa Miller",
-    "canonical_count": 36,
+    "canonical_count": 37,
     "merged": [
       {
         "name": "Lisa L. Miller",
@@ -12713,7 +12717,7 @@
   },
   {
     "canonical": "M. H. Miller",
-    "canonical_count": 87,
+    "canonical_count": 88,
     "merged": [
       {
         "name": "M. H. MILLER",
@@ -12811,7 +12815,7 @@
   },
   {
     "canonical": "Manohla Dargis",
-    "canonical_count": 2739,
+    "canonical_count": 2748,
     "merged": [
       {
         "name": "MANOHLA DARGIS by LORD DARGIS",
@@ -12849,7 +12853,7 @@
   },
   {
     "canonical": "Marc Santora",
-    "canonical_count": 2397,
+    "canonical_count": 2402,
     "merged": [
       {
         "name": "Marc A. Santora",
@@ -13019,7 +13023,7 @@
   },
   {
     "canonical": "Mark Landler",
-    "canonical_count": 4432,
+    "canonical_count": 4438,
     "merged": [
       {
         "name": "MARK LANDLER",
@@ -13093,7 +13097,7 @@
   },
   {
     "canonical": "Mark Miller",
-    "canonical_count": 75,
+    "canonical_count": 76,
     "merged": [
       {
         "name": "Mark Crispin Miller",
@@ -13459,7 +13463,7 @@
   },
   {
     "canonical": "Matthew Rose",
-    "canonical_count": 7,
+    "canonical_count": 8,
     "merged": [
       {
         "name": "Matthew K. Rose",
@@ -13655,7 +13659,7 @@
   },
   {
     "canonical": "Melena Ryzik",
-    "canonical_count": 2292,
+    "canonical_count": 2299,
     "merged": [
       {
         "name": "Melena Z. Ryzik",
@@ -13729,6 +13733,16 @@
     "merged": [
       {
         "name": "Michael Bociurkiw",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "canonical": "Michael J. Boyd",
+    "canonical_count": 1,
+    "merged": [
+      {
+        "name": "Michael Boyd",
         "count": 1
       }
     ]
@@ -13852,6 +13866,16 @@
     ]
   },
   {
+    "canonical": "Michael H. Goldberg",
+    "canonical_count": 1,
+    "merged": [
+      {
+        "name": "Michael Goldberg",
+        "count": 1
+      }
+    ]
+  },
+  {
     "canonical": "Michael J. Grabell",
     "canonical_count": 28,
     "merged": [
@@ -13887,7 +13911,7 @@
   },
   {
     "canonical": "Michael M. Grynbaum",
-    "canonical_count": 2271,
+    "canonical_count": 2274,
     "merged": [
       {
         "name": "MICHAEL M. GRYNBAUM",
@@ -13941,7 +13965,7 @@
   },
   {
     "canonical": "Michael Simon Johnson",
-    "canonical_count": 258,
+    "canonical_count": 262,
     "merged": [
       {
         "name": "Michael Johnson",
@@ -14075,7 +14099,7 @@
   },
   {
     "canonical": "Michael J. de la Merced",
-    "canonical_count": 6148,
+    "canonical_count": 6171,
     "merged": [
       {
         "name": "Michael J. De La Merced",
@@ -14243,7 +14267,7 @@
   },
   {
     "canonical": "Michael S. Schmidt",
-    "canonical_count": 2363,
+    "canonical_count": 2366,
     "merged": [
       {
         "name": "Michael Schmidt",
@@ -14253,7 +14277,7 @@
   },
   {
     "canonical": "Michael Schwirtz",
-    "canonical_count": 1376,
+    "canonical_count": 1377,
     "merged": [
       {
         "name": "MICHAEL SCHWIRTZ",
@@ -14273,7 +14297,7 @@
   },
   {
     "canonical": "Michael D. Shear",
-    "canonical_count": 3578,
+    "canonical_count": 3585,
     "merged": [
       {
         "name": "MICHAEL D. SHEAR",
@@ -14341,7 +14365,7 @@
   },
   {
     "canonical": "Michael Thomas",
-    "canonical_count": 2,
+    "canonical_count": 3,
     "merged": [
       {
         "name": "Michael Tilson Thomas",
@@ -14395,7 +14419,7 @@
   },
   {
     "canonical": "Michelle V. Agins",
-    "canonical_count": 19,
+    "canonical_count": 20,
     "merged": [
       {
         "name": "Michelle Agins",
@@ -14445,7 +14469,7 @@
   },
   {
     "canonical": "Mike McIntire",
-    "canonical_count": 561,
+    "canonical_count": 562,
     "merged": [
       {
         "name": "Mike McINTIRE",
@@ -14545,7 +14569,7 @@
   },
   {
     "canonical": "MJ Franklin",
-    "canonical_count": 32,
+    "canonical_count": 35,
     "merged": [
       {
         "name": "Mj Franklin",
@@ -14813,7 +14837,7 @@
   },
   {
     "canonical": "Neil MacFarquhar",
-    "canonical_count": 1941,
+    "canonical_count": 1943,
     "merged": [
       {
         "name": "Neil Macfarquhar",
@@ -14917,7 +14941,7 @@
   },
   {
     "canonical": "Nicholas Kristof",
-    "canonical_count": 2357,
+    "canonical_count": 2361,
     "merged": [
       {
         "name": "Nicholas D. Kristof",
@@ -15201,7 +15225,7 @@
     "merged": [
       {
         "name": "OK McCausland",
-        "count": 10
+        "count": 11
       }
     ]
   },
@@ -15307,7 +15331,7 @@
   },
   {
     "canonical": "Patricia Cohen",
-    "canonical_count": 1390,
+    "canonical_count": 1392,
     "merged": [
       {
         "name": "Patricia Cline Cohen",
@@ -15379,7 +15403,7 @@
   },
   {
     "canonical": "Patrick Healy",
-    "canonical_count": 4106,
+    "canonical_count": 4112,
     "merged": [
       {
         "name": "Patrick D. Healy",
@@ -15457,7 +15481,7 @@
   },
   {
     "canonical": "Patrick McGeehan",
-    "canonical_count": 2389,
+    "canonical_count": 2392,
     "merged": [
       {
         "name": "Patrick McGEEHAN",
@@ -15569,7 +15593,7 @@
   },
   {
     "canonical": "Paul Elie",
-    "canonical_count": 17,
+    "canonical_count": 18,
     "merged": [
       {
         "name": "paul elie",
@@ -15737,7 +15761,7 @@
   },
   {
     "canonical": "Penelope Green",
-    "canonical_count": 1181,
+    "canonical_count": 1186,
     "merged": [
       {
         "name": "PENELOPE GREEN",
@@ -15801,7 +15825,7 @@
   },
   {
     "canonical": "Peter Baker",
-    "canonical_count": 3046,
+    "canonical_count": 3054,
     "merged": [
       {
         "name": "Peter C. Baker",
@@ -16441,7 +16465,7 @@
   },
   {
     "canonical": "Randi Hutter Epstein",
-    "canonical_count": 57,
+    "canonical_count": 58,
     "merged": [
       {
         "name": "Randi Epstein",
@@ -16525,7 +16549,7 @@
   },
   {
     "canonical": "Rebecca F. Elliott",
-    "canonical_count": 195,
+    "canonical_count": 199,
     "merged": [
       {
         "name": "Rebecca Elliott",
@@ -16739,7 +16763,7 @@
   },
   {
     "canonical": "Richard Ford",
-    "canonical_count": 14,
+    "canonical_count": 15,
     "merged": [
       {
         "name": "Richard Thompson Ford",
@@ -17111,7 +17135,7 @@
   },
   {
     "canonical": "Robert Daniels",
-    "canonical_count": 138,
+    "canonical_count": 139,
     "merged": [
       {
         "name": "Robert V. Daniels",
@@ -17270,16 +17294,16 @@
     "canonical_count": 5,
     "merged": [
       {
+        "name": "Robert B. Semple Jr.",
+        "count": 2
+      },
+      {
         "name": "Robert McG. Thomas Jr.",
         "count": 2
       },
       {
         "name": "Robert W. Mann Jr.",
         "count": 2
-      },
-      {
-        "name": "Robert B. Semple Jr.",
-        "count": 1
       },
       {
         "name": "Robert F. Kennedy Jr.",
@@ -17381,7 +17405,7 @@
   },
   {
     "canonical": "Robert D. McFadden",
-    "canonical_count": 1112,
+    "canonical_count": 1115,
     "merged": [
       {
         "name": "ROBERT D. McFADDEN",
@@ -17545,7 +17569,7 @@
   },
   {
     "canonical": "Robert Siegel",
-    "canonical_count": 20,
+    "canonical_count": 21,
     "merged": [
       {
         "name": "Robert Anthony Siegel",
@@ -17713,7 +17737,7 @@
   },
   {
     "canonical": "Robin Pogrebin",
-    "canonical_count": 2644,
+    "canonical_count": 2647,
     "merged": [
       {
         "name": "Robin J. Pogrebin",
@@ -17871,7 +17895,7 @@
   },
   {
     "canonical": "Ronda Kaysen",
-    "canonical_count": 889,
+    "canonical_count": 893,
     "merged": [
       {
         "name": "RONDA KAYSEN",
@@ -17891,7 +17915,7 @@
   },
   {
     "canonical": "Rosalie R. Radomsky",
-    "canonical_count": 900,
+    "canonical_count": 901,
     "merged": [
       {
         "name": "Rosalie Radomsky",
@@ -17935,7 +17959,7 @@
   },
   {
     "canonical": "Roxana Popescu",
-    "canonical_count": 131,
+    "canonical_count": 132,
     "merged": [
       {
         "name": "Roxana M. Popescu",
@@ -18341,7 +18365,7 @@
   },
   {
     "canonical": "Sarah Maslin Nir",
-    "canonical_count": 1225,
+    "canonical_count": 1227,
     "merged": [
       {
         "name": "Sarah Nir",
@@ -18407,7 +18431,7 @@
   },
   {
     "canonical": "Sasha von Oldershausen",
-    "canonical_count": 23,
+    "canonical_count": 25,
     "merged": [
       {
         "name": "Sasha Von Oldershausen",
@@ -18653,7 +18677,7 @@
   },
   {
     "canonical": "Shaila Dewan",
-    "canonical_count": 907,
+    "canonical_count": 911,
     "merged": [
       {
         "name": "Shaila K. Dewan",
@@ -18667,17 +18691,17 @@
   },
   {
     "canonical": "Shannon Lin",
-    "canonical_count": 71,
+    "canonical_count": 72,
     "merged": [
       {
         "name": "Shannon M. Lin",
-        "count": 71
+        "count": 72
       }
     ]
   },
   {
     "canonical": "Sharon LaFraniere",
-    "canonical_count": 783,
+    "canonical_count": 787,
     "merged": [
       {
         "name": "Sharon Lafraniere",
@@ -18691,7 +18715,7 @@
   },
   {
     "canonical": "Sharon Otterman",
-    "canonical_count": 1035,
+    "canonical_count": 1041,
     "merged": [
       {
         "name": "SHARON OTTERMAN",
@@ -18725,7 +18749,7 @@
   },
   {
     "canonical": "Sheryl Gay Stolberg",
-    "canonical_count": 3511,
+    "canonical_count": 3515,
     "merged": [
       {
         "name": "SHERYL GAY STOLBERG",
@@ -18889,7 +18913,7 @@
   },
   {
     "canonical": "Stephanie Rosenbloom",
-    "canonical_count": 863,
+    "canonical_count": 864,
     "merged": [
       {
         "name": "STEPHANIE ROSENBLOOM",
@@ -19097,7 +19121,7 @@
   },
   {
     "canonical": "Steven Erlanger",
-    "canonical_count": 3580,
+    "canonical_count": 3581,
     "merged": [
       {
         "name": "STEVEN ERLANGER",
@@ -19117,7 +19141,7 @@
   },
   {
     "canonical": "Steven Kurutz",
-    "canonical_count": 913,
+    "canonical_count": 915,
     "merged": [
       {
         "name": "STEVEN KURUTZ",
@@ -19253,7 +19277,7 @@
     "merged": [
       {
         "name": "Sui-Lee Wee",
-        "count": 147
+        "count": 153
       }
     ]
   },
@@ -19585,7 +19609,7 @@
   },
   {
     "canonical": "Tammy LaGorce",
-    "canonical_count": 168,
+    "canonical_count": 171,
     "merged": [
       {
         "name": "Tammy Lagorce",
@@ -19599,7 +19623,7 @@
   },
   {
     "canonical": "Taylor Mitchell Brown",
-    "canonical_count": 7,
+    "canonical_count": 9,
     "merged": [
       {
         "name": "Taylor Brown",
@@ -19719,7 +19743,7 @@
   },
   {
     "canonical": "The Editorial Board",
-    "canonical_count": 7291,
+    "canonical_count": 7298,
     "merged": [
       {
         "name": "THE EDITORIAL BOARD",
@@ -19774,12 +19798,12 @@
     "canonical_count": 173,
     "merged": [
       {
-        "name": "The New York Times Food Desk",
-        "count": 5
+        "name": "the Styles Desk",
+        "count": 8
       },
       {
-        "name": "the Styles Desk",
-        "count": 4
+        "name": "The New York Times Food Desk",
+        "count": 5
       },
       {
         "name": "The New York Times Climate Desk",
@@ -19851,7 +19875,11 @@
       },
       {
         "name": "The Editors of T Magazine",
-        "count": 4
+        "count": 3
+      },
+      {
+        "name": "the Editors of T Magazine",
+        "count": 2
       },
       {
         "name": "the New York Times Magazine",
@@ -19861,7 +19889,7 @@
   },
   {
     "canonical": "The Learning Network",
-    "canonical_count": 7814,
+    "canonical_count": 7871,
     "merged": [
       {
         "name": "THE LEARNING NETWORK",
@@ -20013,7 +20041,7 @@
     "merged": [
       {
         "name": "The New York Times Books Staff",
-        "count": 58
+        "count": 60
       },
       {
         "name": "The Upshot Staff",
@@ -20043,7 +20071,7 @@
   },
   {
     "canonical": "The Headlines Team",
-    "canonical_count": 40,
+    "canonical_count": 43,
     "merged": [
       {
         "name": "The Morning Team",
@@ -20051,7 +20079,7 @@
       },
       {
         "name": "The Modern Love Podcast Team",
-        "count": 8
+        "count": 9
       },
       {
         "name": "The Serial Team",
@@ -20101,7 +20129,7 @@
   },
   {
     "canonical": "The New York Times",
-    "canonical_count": 37436,
+    "canonical_count": 37452,
     "merged": [
       {
         "name": "THE NEW YORK TIMES",
@@ -20177,6 +20205,16 @@
     "merged": [
       {
         "name": "Theodore A. Postol",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "canonical": "Theresa Brown",
+    "canonical_count": 94,
+    "merged": [
+      {
+        "name": "Theresa Cardinal Brown",
         "count": 1
       }
     ]
@@ -20263,7 +20301,7 @@
   },
   {
     "canonical": "Thomas L. Friedman",
-    "canonical_count": 2031,
+    "canonical_count": 2033,
     "merged": [
       {
         "name": "Thomas Friedman",
@@ -20367,7 +20405,7 @@
   },
   {
     "canonical": "Thomas Rogers",
-    "canonical_count": 97,
+    "canonical_count": 98,
     "merged": [
       {
         "name": "Thomas S. Rogers",
@@ -20447,7 +20485,7 @@
   },
   {
     "canonical": "Tim McKeough",
-    "canonical_count": 1220,
+    "canonical_count": 1224,
     "merged": [
       {
         "name": "Tim McKEOUGH",
@@ -20465,7 +20503,7 @@
   },
   {
     "canonical": "Tim F. Schneider",
-    "canonical_count": 14,
+    "canonical_count": 16,
     "merged": [
       {
         "name": "Tim Schneider",
@@ -20639,7 +20677,7 @@
     "merged": [
       {
         "name": "Tressie McMillan Cottom",
-        "count": 34
+        "count": 36
       }
     ]
   },
@@ -21031,7 +21069,7 @@
   },
   {
     "canonical": "William J. Broad",
-    "canonical_count": 967,
+    "canonical_count": 970,
     "merged": [
       {
         "name": "William Broad",
@@ -21051,7 +21089,7 @@
   },
   {
     "canonical": "William B. Davis",
-    "canonical_count": 296,
+    "canonical_count": 303,
     "merged": [
       {
         "name": "William P. Davis",
@@ -21195,7 +21233,7 @@
   },
   {
     "canonical": "William K. Rashbaum",
-    "canonical_count": 2323,
+    "canonical_count": 2325,
     "merged": [
       {
         "name": "William K <missing Dot> Rashbaum",
@@ -21299,7 +21337,7 @@
   },
   {
     "canonical": "Yeganeh Torbati",
-    "canonical_count": 83,
+    "canonical_count": 85,
     "merged": [
       {
         "name": "Yeganeh June Torbati",
