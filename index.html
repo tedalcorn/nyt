@@ -56,6 +56,19 @@
   .view { display: none; }
   .view.active { display: block; }
 
+
+  /* API sunset notice */
+  .sunset-strip {
+    background: #f6d55c; border-bottom: 1px solid #d9b93f;
+    font-family: 'nyt-franklin', Arial, Helvetica, sans-serif; font-size: 13px;
+    line-height: 1.45; color: #121212; text-align: center; padding: 7px 16px;
+  }
+  .sunset-strip .lbl {
+    color: #121212; font-weight: 700; font-size: 11px;
+    letter-spacing: 0.08em; text-transform: uppercase; margin-right: 8px;
+  }
+  .sunset-strip a { color: #121212; font-weight: 600; cursor: pointer; white-space: nowrap; text-decoration: underline; }
+
   /* Home header (disclaimer + stats) */
   .home-header { margin: 4px 0 18px; }
   .home-disclaimer {
@@ -449,6 +462,22 @@
   <img src="graphics/below-the-fold-badge.svg" alt="Below the Fold" style="height:64px;cursor:pointer" onclick="showView('home');window.scrollTo({top:0,behavior:'smooth'})">
 </header>
 
+<div class="sunset-strip" id="sunsetStrip">
+  <span class="lbl" id="sunsetLbl">Notice</span><span id="sunsetMsg">The New York Times has announced it is closing its public APIs on Jan. 4, 2027. After that, Below the Fold will remain online as an archive but will no longer be updated.</span>
+  <a onclick="showView('about');setTimeout(function(){var e=document.getElementById('about-sunset');if(e)e.scrollIntoView({behavior:'smooth',block:'start'});},60)">Details</a>
+</div>
+<script>
+(function(){
+  if (new Date() < new Date('2027-01-04T00:00:00-05:00')) return;
+  document.getElementById('sunsetLbl').textContent = 'Archived';
+  document.getElementById('sunsetMsg').textContent = 'The New York Times closed its public APIs in January 2027. Below the Fold is no longer updated and covers January 2000 through December 2026.';
+  document.addEventListener('DOMContentLoaded', function(){
+    var s = document.getElementById('homeRange');
+    if (s) s.textContent = 'from January 2000 through December 2026, retrieved through the NYT Archive API before the Times closed it in January 2027';
+  });
+})();
+</script>
+
 <nav id="nav">
   <button data-view="home" class="active" style="display:none">Home</button>
   <button data-view="beats">Beats</button>
@@ -470,7 +499,7 @@
   <!-- HOME -->
   <div class="view" id="view-home">
     <div class="home-header">
-      <p class="home-disclaimer">This dashboard draws on every article published in <strong><em>The New York Times</em></strong> from January 2000 to the present, retrieved through the NYT Archive API and updated monthly. Errors in the API or in the function of the website could yield spurious conclusions, so users should independently verify any findings.</p>
+      <p class="home-disclaimer">This dashboard draws on every article published in <strong><em>The New York Times</em></strong> <span id="homeRange">from January 2000 to the present, retrieved through the NYT Archive API and updated monthly</span>. Errors in the API or in the function of the website could yield spurious conclusions, so users should independently verify any findings.</p>
       <div class="stats-row" id="statsRow"></div>
     </div>
 
@@ -1056,7 +1085,13 @@
 
   <div class="view" id="view-about">
     <div class="chart-box" style="font-size:14px;line-height:1.7">
-      <h4 style="margin-top:0">Data source</h4>
+
+      <h4 style="margin-top:0" id="about-sunset">End of updates</h4>
+      <p>Below the Fold is built entirely on the Archive API of <em>The New York Times</em>, a public index of what the paper has published: for each article a headline, byline, section, date, word count, subject tags and a short excerpt, but not the full text. The Times opened its APIs to outside developers in 2009, and they have been a resource for classrooms and research projects since.</p>
+      <p>In December 2026 the Times told developers it would retire the APIs and begin deleting their accounts on Jan. 4, 2027, &ldquo;as part of our commitment to protecting our intellectual property from unauthorized and unlicensed use.&rdquo; No public replacement was offered.</p>
+      <p>This site will take its last update when that access ends and will stay online in that form, covering January 2000 through December 2026. Nothing published after that will appear here, and the existing data can no longer be checked against its source.</p>
+
+      <h4>Data source</h4>
       <div class="about-data-source">
         <p><em>The New York Times</em> Archive API indexes all document types published on nytimes.com — news, opinion, reviews, obituaries, and interactives — and this dashboard includes all of them.</p>
         <div class="about-monthly-chart">
@@ -9829,7 +9864,7 @@ loadData();
         async src="//gc.zgo.at/count.js"></script>
 <div style="position:fixed;bottom:8px;right:12px;font-size:10px;color:#bbb;z-index:9999;display:flex;align-items:center;gap:8px">
   <a href="https://forms.gle/6zyN4X1ds4j2LpTV7" target="_blank" style="color:#888;text-decoration:none;border:1px solid #ddd;border-radius:3px;padding:2px 6px;background:#fff;font-size:10px">Send feedback</a>
-  <span id="bottomRevStamp" style="pointer-events:none">Last revised: 12/5/26 2:28pm</span>
+  <span id="bottomRevStamp" style="pointer-events:none">Last revised: 12/5/26 3:09pm</span>
 </div>
 </body>
 </html>
